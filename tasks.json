@@ -1,0 +1,22 @@
+[
+    {
+        "0": "Pray",
+        "Done": true
+    },
+    {
+        "1": "Exercise",
+        "Done": true
+    },
+    {
+        "2": "Chores",
+        "Done": true
+    },
+    {
+        "3": "Eat",
+        "Done": false
+    },
+    {
+        "4": "Read Mails",
+        "Done": false
+    }
+]
